@@ -3,53 +3,60 @@
 </p>
 
 <p align="center">
-    <img width="2172" height="724" alt="file_00000000818c820ea2dd506aff5b1659" src="https://github.com/user-attachments/assets/be9e966a-569b-4643-ad88-6ae84293f7b4" />
+  <img width="2172" height="724" alt="file_00000000818c820ea2dd506aff5b1659" src="https://github.com/user-attachments/assets/be9e966a-569b-4643-ad88-6ae84293f7b4" />
 </p>
 
 <div align="right">
-  <a href="README.md">🇧🇷 Leia em Português</a>
+  <a href="README.md">Leia em Português 🇧🇷</a>
 </div>
 
-<h3 align="center"> Back-End & DevSecOps Developer</h3>
-<p align="center"><em>Focused on integrating security into the software development life cycle (SDLC) — from code to deployment — through automation and robust infrastructure.</em></p>
+<h3 align="center">DevSecOps & Cybersecurity</h3>
+<p align="center"><em>Security at every stage of the software development life cycle (SDLC), from code to deploy, with automation and Security by Design.</em></p>
 
 ---
 
 ### About Me
 
-I operate at the intersection of back-end application development and secure CI/CD pipeline operations. My technical foundation combines building reliable code with the proactive implementation of security controls and *Security by Design*.
+My focus is **DevSecOps**: building security into CI/CD pipelines and applications from the very start. My back-end background (Java and Python) helps me understand the code I'm protecting, and I bring over 9 years of experience in technical support and customer service.
 
-- **Back-End:** Building RESTful APIs and applications in **Java (OOP)**, **Python**, and data structuring with **JSON**.
-
-- **DevSecOps & Infrastructure:** Pipeline automation with **GitHub Actions**, scalable containerization using **Docker**, **Linux** environment management, plus hosting and deployment on platforms like **Vercel** and **Clever Cloud**.
-
-- **Cybersecurity & Quality:** Applying *least privilege* practices, secure credentials management (Secrets), quality and security analysis with **SonarCloud**, advanced access control with **Spring Security**, routine automation, and fundamentals of the OWASP Top 10.
-
-- **Database:** Modern management with **Neon Tech (PostgreSQL Serverless)**.
-
+* **Pipeline & Infrastructure:** automation with **GitHub Actions**, containers with **Docker**, **Linux** environments, and deployment on **Vercel** and **Render**.
+* **Application Security:** authentication with **JWT** and **Spring Security**, input validation and sanitization, rate limiting, restricted CORS, and working knowledge of the **OWASP Top 10**.
+* **Secrets & Quality:** **least privilege** principle, credential management with **Secrets** and environment variables, code analysis with **SonarCloud**.
+* **Supporting Back-End:** RESTful APIs in **Java** and **Python**, with **PostgreSQL** on **Neon**.
 
 ---
 
 ### 🌷 Tech Stack & Tools
 
-#### Languages & Back-End
+#### Security
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP_Top_10-C71585?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-C71585?style=for-the-badge&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-C71585?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarCloud-C71585?style=for-the-badge&logo=sonarcloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semgrep-coming_soon-4E545C?style=for-the-badge&logo=semgrep&logoColor=white&labelColor=C71585" />
+  <img src="https://img.shields.io/badge/Trivy-coming_soon-4E545C?style=for-the-badge&logo=trivy&logoColor=white&labelColor=C71585" />
+</p>
+
+#### DevOps, Infra & Cloud
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-C71585?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-C71585?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-C71585?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-C71585?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-C71585?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-C71585?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-C71585?style=for-the-badge&logo=render&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-coming_soon-4E545C?style=for-the-badge&logo=terraform&logoColor=white&labelColor=C71585" />
+  <img src="https://img.shields.io/badge/Kubernetes-coming_soon-4E545C?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=C71585" />
+</p>
+
+#### Languages & Data
 <p align="center">
   <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-C71585?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Security-C71585?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/JSON-C71585?style=for-the-badge&logo=json&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-C71585?style=for-the-badge&logo=javascript&logoColor=white" />
-</p>
-
-#### DevSecOps, Infra, Cloud & QA
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-C71585?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-C71585?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-C71585?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-C71585?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-C71585?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Clever_Cloud-C71585?style=for-the-badge&logo=clever-cloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/SonarCloud-C71585?style=for-the-badge&logo=sonarcloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-C71585?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Neon-C71585?style=for-the-badge&logo=neon&logoColor=white" />
 </p>
 
@@ -62,7 +69,7 @@ I operate at the intersection of back-end application development and secure CI/
 
 ---
 
-### Metrics & Statistics
+### Metrics & Stats
 
 <div align="center">
   <!-- General Stats -->
@@ -84,7 +91,7 @@ I operate at the intersection of back-end application development and secure CI/
 
 ---
 
-### 💻 Contate-me / Let's Connect
+### 💻 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ingrid-bruder" target="_blank">
