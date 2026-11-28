@@ -4,47 +4,59 @@
 
 <p align="center">
   <img width="2172" height="724" alt="file_00000000818c820ea2dd506aff5b1659" src="https://github.com/user-attachments/assets/be9e966a-569b-4643-ad88-6ae84293f7b4" />
+</p>
 
 <div align="right">
   <a href="README.EN.md">🇺🇸 Read in English</a>
 </div>
 
-<h3 align="center"> Desenvolvedora Back-End & DevSecOps</h3>
-<p align="center"><em>Focada em integrar a segurança ao ciclo de vida de desenvolvimento (SDLC) — do código ao deploy — através de automação e infraestrutura robusta.</em></p>
+<h3 align="center">DevSecOps & Cibersegurança</h3>
+<p align="center"><em>Segurança em cada etapa do ciclo de desenvolvimento (SDLC), do código ao deploy, com automação e Security by Design.</em></p>
 
 ---
 
 ### Sobre mim
 
-Atuo na interseção entre o desenvolvimento de aplicações back-end e a operação de esteiras de CI/CD seguras. Minha base técnica combina a construção de código confiável com a implementação proativa de controles de segurança e *Security by Design*.
+Meu foco é **DevSecOps**: integrar segurança às esteiras de CI/CD e às aplicações desde o começo. A base em back-end (Java e Python) me ajuda a entender o código que estou protegendo, e trago mais de 9 anos de experiência em suporte técnico e atendimento.
 
-* **Back-End:** Criação de APIs RESTful e aplicações em **Java (POO)**, **Python** e estruturação de dados em **JSON**.
-* **DevSecOps & Infraestrutura:** Automação de pipelines com **GitHub Actions**, containerização escalável com **Docker**, gerenciamento de ambientes **Linux**, além de hospedagem e deploy em plataformas como **Vercel** e **Clever Cloud**.
-* **Cibersegurança & Qualidade:** Aplicação de práticas de *menor privilégio*, gestão segura de credenciais (Secrets), análise de qualidade e segurança com **SonarCloud**, controle de acesso avançado com **Spring Security**, automação de rotinas e noções de OWASP Top 10.
-* **Banco de Dados:** Gerenciamento moderno com **Neon Tech (PostgreSQL Serverless)**.
+* **Pipeline & Infraestrutura:** automação com **GitHub Actions**, containers com **Docker**, ambientes **Linux** e deploy em **Vercel** e **Render**.
+* **Segurança de Aplicações:** autenticação com **JWT** e **Spring Security**, validação e sanitização de entradas, limite de requisições, CORS restrito e noções de **OWASP Top 10**.
+* **Segredos & Qualidade:** princípio do **menor privilégio**, gestão de credenciais com **Secrets** e variáveis de ambiente, análise de código com **SonarCloud**.
+* **Back-End de apoio:** APIs RESTful em **Java** e **Python**, com **PostgreSQL** no **Neon**.
 
 ---
 
 ### 🌷 Tech Stack & Ferramentas
 
-#### Linguagens & Back-End
+#### Segurança
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP_Top_10-C71585?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-C71585?style=for-the-badge&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-C71585?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarCloud-C71585?style=for-the-badge&logo=sonarcloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semgrep-em_breve-4E545C?style=for-the-badge&logo=semgrep&logoColor=white&labelColor=C71585" />
+  <img src="https://img.shields.io/badge/Trivy-em_breve-4E545C?style=for-the-badge&logo=trivy&logoColor=white&labelColor=C71585" />
+</p>
+
+#### DevOps, Infra & Cloud
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-C71585?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-C71585?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-C71585?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-C71585?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-C71585?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-C71585?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-C71585?style=for-the-badge&logo=render&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-em_breve-4E545C?style=for-the-badge&logo=terraform&logoColor=white&labelColor=C71585" />
+  <img src="https://img.shields.io/badge/Kubernetes-em_breve-4E545C?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=C71585" />
+</p>
+
+#### Linguagens & Dados
 <p align="center">
   <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-C71585?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Security-C71585?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/JSON-C71585?style=for-the-badge&logo=json&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-C71585?style=for-the-badge&logo=javascript&logoColor=white" />
-</p>
-
-#### DevSecOps, Infra, Cloud & QA
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-C71585?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-C71585?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-C71585?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-C71585?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-C71585?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Clever_Cloud-C71585?style=for-the-badge&logo=clever-cloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/SonarCloud-C71585?style=for-the-badge&logo=sonarcloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-C71585?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Neon-C71585?style=for-the-badge&logo=neon&logoColor=white" />
 </p>
 
